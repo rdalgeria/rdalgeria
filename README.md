@@ -43,5 +43,5 @@ Currently open to **Software Development**, **Quality Assurance**, and **Data An
 ---
 
 ### Connect With Me
-* **LinkedIn:** [linkedin.com/in/rdalgeria](https://www.linkedin.com/in/rdalgeria/)
-* **Email:** rdialgeria@gmail.com
+* **LinkedIn:** [linkedin.com/in/rdalgeria]
+* **Email:** algeria.rheyven.delarosa@gmail.com
