@@ -1,8 +1,8 @@
 # Hi, I'm Rheyven Algeria
 
-4th-year Bachelor of Science in Information Technology student at **Quezon City University** (Expected graduation: July 2027). I build web platforms, work with IoT hardware, test software for reliability, and turn raw data into usable insights.
+4th-year Bachelor of Science in Information Technology student at **Quezon City University**. I build IoT hardware, test software for reliability, and turn raw data into usable insights.
 
-Currently open to **Software Development**, **Quality Assurance**, and **Data Analyst** internships.
+Currently open to **Quality Assurance** and **Data Analyst** internships.
 
 ---
 
@@ -33,9 +33,9 @@ Currently open to **Software Development**, **Quality Assurance**, and **Data An
 
 ### Featured Projects
 
-* **Hair2Harvest** — *Web Platform Developer & QA Tester*  
+* **Hair2Harvest** — *QA Tester, Data Analyst and Researcher*  
   An IoT-based hair waste collection and automated composting system powered by ESP32 and MongoDB Atlas, paired with a web management platform and public collection tracker designed for general use.
-* **ShEssentials** — *QA Tester & Project Scheduler*  
+* **ShEssentials** — *QA Tester and Researcher*  
   Sales and finance management system where I managed QA test plans, test cases, and delivery timelines.
 * **Library Noise-Monitoring Prototype** — *Hardware / Embedded Dev*  
   An Arduino Uno prototype using a microphone amplifier sound sensor and multi-color LED alerts to track ambient noise levels.
@@ -43,5 +43,5 @@ Currently open to **Software Development**, **Quality Assurance**, and **Data An
 ---
 
 ### Connect With Me
-* **LinkedIn:** [linkedin.com/in/rdalgeria]
+* **LinkedIn:** linkedin.com/in/rdalgeria
 * **Email:** algeria.rheyven.delarosa@gmail.com
